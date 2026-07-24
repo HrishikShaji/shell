@@ -1,6 +1,6 @@
 use std::io::{self, BufRead};
 
-// TODO (structure): implement per the lesson description.
+// TODO (tokenize): implement per the lesson description.
 
 fn main() {
     let stdin = io::stdin();

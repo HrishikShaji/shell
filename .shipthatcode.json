@@ -1,54 +1,74 @@
 {
-  "course": "build-jwt",
+  "course": "build-shell",
   "language": "rust",
   "language_id": 73,
   "entrypoint": "main.rs",
   "version": 1,
-  "content_hash": "56ed4abb1b90e037",
+  "content_hash": "6b83376e610d948c",
   "lessons": [
     {
-      "slug": "structure",
-      "tests_hash": "7a36a0237c25"
+      "slug": "tokenize",
+      "tests_hash": "c971522417bf"
     },
     {
-      "slug": "header-payload",
-      "tests_hash": "3a58dc8b431a"
+      "slug": "pipelines",
+      "tests_hash": "33be7be46c91"
     },
     {
-      "slug": "hs256",
-      "tests_hash": "2998c583f99e"
+      "slug": "redirects",
+      "tests_hash": "d3b5f6c9cf53"
     },
     {
-      "slug": "rs256",
-      "tests_hash": "8e031f3cceee"
+      "slug": "heredocs",
+      "tests_hash": "c31ea4df67f1"
     },
     {
-      "slug": "claims",
-      "tests_hash": "6b0e4089ca44"
+      "slug": "builtin-cd",
+      "tests_hash": "8a93ba3b1681"
     },
     {
-      "slug": "key-rotation",
-      "tests_hash": "1093852baa0e"
+      "slug": "vars-expand",
+      "tests_hash": "406e0022d68e"
     },
     {
-      "slug": "attacks",
-      "tests_hash": "fcfe51e02cdc"
+      "slug": "globbing",
+      "tests_hash": "15a2ca18103f"
     },
     {
-      "slug": "full-jwt",
-      "tests_hash": "bcb5d0e7bfdc"
+      "slug": "command-substitution",
+      "tests_hash": "39a99f639522"
     },
     {
-      "slug": "alg-none-defense",
-      "tests_hash": "8374a6af6e98"
+      "slug": "fork-exec",
+      "tests_hash": "17f0736e400f"
     },
     {
-      "slug": "jwks-registry",
-      "tests_hash": "1b6af1770ad6"
+      "slug": "exec-pipeline",
+      "tests_hash": "8585149faf5f"
     },
     {
-      "slug": "refresh-rotation",
-      "tests_hash": "2f0fec407bb3"
+      "slug": "exec-redirects",
+      "tests_hash": "7909c50e7d60"
+    },
+    {
+      "slug": "logical-operators",
+      "tests_hash": "c873add2d118"
+    },
+    {
+      "slug": "signals",
+      "tests_hash": "bea211deaf14"
+    },
+    {
+      "slug": "history",
+      "tests_hash": "ce515f1adeab"
+    },
+    {
+      "slug": "full-shell",
+      "tests_hash": "866ba6c55228"
+    },
+    {
+      "slug": "job-control",
+      "tests_hash": "7f1e5be4bbac"
     }
   ]
 }
