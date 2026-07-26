@@ -8,6 +8,46 @@ fn main() {
         let l = line.unwrap();
         if l.is_empty() { continue; }
 
+        let tokens = tokenize(l);
+
+        let tokenized_commands:Vec<String> = tokens.iter()
+            .map(|tok| tok[1..tok.len()-1].to_string()).collect();
+
+
+        // println!("{}",tokenized_commands.join(" "));
+
+pipeline(tokenized_commands);
+
+    }
+}
+
+fn pipeline(tokens:Vec<String>){
+    // println!("Input:{:?}",tokens);
+
+    let mut pipeline_tokens:Vec<String> = vec![];
+let mut pipe_found = false;
+let mut token_exist = false;
+
+        for token in tokens.iter(){
+match token.as_str() {
+                "|"=>{
+                pipeline_tokens.push(token.to_string());
+                },
+                _ =>{
+                pipeline_tokens.push(token.to_string());
+            }
+            }
+        }
+
+    if pipeline_tokens[0] == "|" || pipeline_tokens[pipeline_tokens.len()-1] == "|" {
+                    println!("ERR syntax error: empty command in pipeline");
+    }else{
+        println!("{}",pipeline_tokens.join(" "));
+    }
+
+}
+
+fn tokenize(l:String)->Vec<String>{
 
         let mut tokens:Vec<String> = vec![];
         let mut token = String::new();
@@ -80,10 +120,10 @@ is_inside_single_quote = !is_inside_single_quote;
             println!("ERR unterminated quote");
         }else{
 
-        println!(
-            "{}",
-        tokens.join(" "));
+        // println!(
+        //     "{}",
+        // tokens.join(" "));
         }
 
-    }
+    tokens
 }
